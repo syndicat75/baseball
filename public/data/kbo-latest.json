@@ -1,6 +1,6 @@
 {
-  "asOfDate": "2027-01-01",
-  "fetchedAt": "2027-01-01T14:11:36.742Z",
+  "asOfDate": "2027-01-02",
+  "fetchedAt": "2027-01-02T00:32:37.846Z",
   "standingsSource": "official-kbo-en",
   "standingsSourceLabel": "KBO 공식 영문 데이터",
   "scheduleSource": "bundled-fallback",
